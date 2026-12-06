@@ -20,6 +20,7 @@ class Session{
 	 	if (self::get("login") == false) {
 	 		self::destroy();
 	 		header("Location:index.php");
+	 		exit;
 	 	}
 	 }
 
@@ -28,6 +29,7 @@ class Session{
 	 	if (self::get("adminLogin") == false) {
 	 		self::destroy();
 	 		header("Location:login.php");
+	 		exit;
 	 	}
 	 }
 
@@ -41,6 +43,7 @@ class Session{
 	 	self::init();
 	 	if (self::get("adminLogin") == true) {
 	 		header("Location:index.php");
+	 		exit;
 	 	}
 	 }
 
